@@ -20,13 +20,42 @@
       --border: #d1d5db;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Noto Sans Khmer', 'Battambang', sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; padding: 20px; }
+    body {
+      font-family: 'Noto Sans Khmer', 'Battambang', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
     .container { max-width: 1200px; margin: 0 auto; }
-    header { background: var(--card); padding: 20px 24px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); margin-bottom: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    header {
+      background: var(--card);
+      padding: 20px 24px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
     header h1 { font-size: 1.4rem; color: var(--primary); }
     header p { font-size: 0.9rem; color: var(--muted); }
     .actions-top { display: flex; gap: 10px; flex-wrap: wrap; }
-    button { font-family: inherit; font-size: 0.9rem; font-weight: 600; padding: 9px 16px; border: none; border-radius: 8px; cursor: pointer; transition: background 0.2s, transform 0.05s; display: inline-flex; align-items: center; gap: 6px; }
+    button {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 9px 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.05s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
     button:active { transform: scale(0.98); }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-hover); }
@@ -37,16 +66,48 @@
     .btn-danger { background: var(--danger); color: #fff; padding: 4px 8px; font-size: 0.8rem; }
     .btn-danger:hover { background: #c81e1e; }
     .btn-edit { background: #d97706; color: #fff; padding: 4px 8px; font-size: 0.8rem; }
-    .card { background: var(--card); border-radius: 12px; padding: 20px 24px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); margin-bottom: 20px; }
-    .card h2 { font-size: 1.15rem; margin-bottom: 14px; border-bottom: 1px solid #e5e7eb; padding-bottom: 8px; }
-    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px 24px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 8px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
     .form-group { display: flex; flex-direction: column; gap: 5px; }
-    .form-group.full-width { grid-column: 1 / -1; }
     label { font-size: 0.88rem; font-weight: 600; }
-    input, select { font-family: inherit; font-size: 0.92rem; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; outline: none; width: 100%; }
-    input:focus, select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.15); }
+    input, select {
+      font-family: inherit;
+      font-size: 0.92rem;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      outline: none;
+      width: 100%;
+    }
+    input:focus, select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.15);
+    }
     .form-buttons { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
-    .toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
     .search-box { max-width: 300px; width: 100%; }
     .table-wrap { overflow-x: auto; }
 
@@ -64,7 +125,7 @@
     }
     .text-center { text-align: center; }
     .text-right { text-align: right; }
-    .total-row td { font-weight: 700; background-color: #fff; }
+    .total-row td { font-weight: 700; background-color: #ffffff; }
     .total-highlight {
       background-color: #ffff00 !important;
       -webkit-print-color-adjust: exact;
@@ -74,7 +135,7 @@
     .empty-state { text-align: center; color: var(--muted); padding: 20px 10px; }
 
     @media print {
-      body { background: #fff; padding: 0; }
+      body { background: #ffffff; padding: 0; }
       header, .form-card, .toolbar, .col-actions, .no-print { display: none !important; }
       .card { box-shadow: none; padding: 0; border: none; }
       .print-header { display: block; }
@@ -93,8 +154,8 @@
         <p>ទម្រង់តារាងស្តង់ដារតាមរូបភាពគំរូ និងមុខងាររក្សាទុក PDF</p>
       </div>
       <div class="actions-top">
-        <button class="btn-success" onclick="saveAsPDF()">📄 រក្សាទុក PDF</button>
-        <button class="btn-primary" onclick="printReport()">🖨️ បោះពុម្ព (Print)</button>
+        <button type="button" class="btn-success" onclick="saveAsPDF()">📄 រក្សាទុក PDF</button>
+        <button type="button" class="btn-primary" onclick="printReport()">🖨️ បោះពុម្ព (Print)</button>
       </div>
     </header>
 
@@ -253,210 +314,219 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <script>
-    const STORAGE_KEY = 'shipping_table_yellow_header_v1';
-    let records = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-    const form = document.getElementById('shippingForm');
-    const shipDateInput = document.getElementById('shipDate');
-    const unitPriceInput = document.getElementById('unitPrice');
-    const subTotalInput = document.getElementById('subTotal');
-
-    shipDateInput.value = new Date().toISOString().split('T')[0];
-
-    // បញ្ចូលតម្លៃ Sub ស្វ័យប្រវត្តិពេលវាយ Unit Price
-    unitPriceInput.addEventListener('input', () => {
-      if (document.getElementById('editIndex').value === '-1') {
-        subTotalInput.value = unitPriceInput.value;
+    document.addEventListener('DOMContentLoaded', function () {
+      const STORAGE_KEY = 'shipping_table_yellow_header_v1';
+      let records = [];
+      try {
+        records = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      } catch (err) {
+        records = [];
       }
-    });
 
-    function formatDisplayDate(isoDate) {
-      if (!isoDate) return '';
-      const parts = isoDate.split('-');
-      if (parts.length !== 3) return isoDate;
-      return `${parts[2]}.${parts[1]}.${parts[0]}`;
-    }
+      const form = document.getElementById('shippingForm');
+      const shipDateInput = document.getElementById('shipDate');
+      const unitPriceInput = document.getElementById('unitPrice');
+      const subTotalInput = document.getElementById('subTotal');
 
-    function saveStorage() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
-    }
+      shipDateInput.value = new Date().toISOString().split('T')[0];
 
-    function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    function renderTable() {
-      const q = document.getElementById('searchInput').value.trim().toLowerCase();
-      const tbody = document.getElementById('tableBody');
-      tbody.innerHTML = '';
-      let totalTrucks = 0;
-      let totalSub = 0;
-      let rowNum = 0;
-
-      records.forEach((item, index) => {
-        const hay = [item.docNo, item.plateNo, item.pickupLocation, item.dropoffLocation, item.statementNo, item.blankCol]
-          .join(' ')
-          .toLowerCase();
-        if (q && !hay.includes(q)) return;
-        rowNum++;
-
-        const trucks = parseInt(item.truckQty, 10) || 0;
-        const unitP = parseFloat(item.unitPrice) || 0;
-        const subP = parseFloat(item.subTotal) || 0;
-        totalTrucks += trucks;
-        totalSub += subP;
-
-        const tr = document.createElement('tr');
-        tr.innerHTML = `
-          <td class="text-center">${rowNum}</td>
-          <td class="text-center">${escapeHtml(formatDisplayDate(item.shipDate))}</td>
-          <td class="text-center">${escapeHtml(item.blankCol)}</td>
-          <td class="text-center">${escapeHtml(item.docNo)}</td>
-          <td class="text-center">${escapeHtml(item.plateNo)}</td>
-          <td class="text-center">${escapeHtml(item.pickupLocation)}</td>
-          <td>${escapeHtml(item.dropoffLocation)}</td>
-          <td class="text-center">${trucks}</td>
-          <td class="text-center">${escapeHtml(item.dropQty)}</td>
-          <td class="text-right">$ ${unitP.toFixed(2)}</td>
-          <td class="text-right">$ ${subP.toFixed(2)}</td>
-          <td class="text-center">${escapeHtml(item.statementNo)}</td>
-          <td class="col-actions no-print text-center" style="white-space:nowrap;">
-            <button type="button" class="btn-edit" onclick="editRecord(${index})">កែ</button>
-            <button type="button" class="btn-danger" onclick="deleteRecord(${index})">លុប</button>
-          </td>
-        `;
-        tbody.appendChild(tr);
+      unitPriceInput.addEventListener('input', function () {
+        if (document.getElementById('editIndex').value === '-1') {
+          subTotalInput.value = unitPriceInput.value;
+        }
       });
 
-      if (rowNum === 0) {
-        tbody.innerHTML = '<tr><td colspan="13" class="empty-state">មិនទាន់មានទិន្នន័យទេ។ សូមបញ្ចូលទិន្នន័យខាងលើ។</td></tr>';
+      function formatDisplayDate(isoDate) {
+        if (!isoDate) return '';
+        const parts = isoDate.split('-');
+        if (parts.length !== 3) return isoDate;
+        return parts[2] + '.' + parts[1] + '.' + parts[0];
       }
 
-      document.getElementById('totalTrucks').textContent = totalTrucks;
-      document.getElementById('totalSub').textContent = '$ ' + totalSub.toFixed(2);
-    }
+      function saveStorage() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
+        } catch (err) {
+          console.error('Storage error:', err);
+        }
+      }
 
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const entry = {
-        shipDate: document.getElementById('shipDate').value,
-        blankCol: document.getElementById('blankCol').value.trim(),
-        docNo: document.getElementById('docNo').value.trim(),
-        plateNo: document.getElementById('plateNo').value.trim(),
-        pickupLocation: document.getElementById('pickupLocation').value.trim(),
-        dropoffLocation: document.getElementById('dropoffLocation').value,
-        truckQty: parseInt(document.getElementById('truckQty').value, 10) || 1,
-        dropQty: parseInt(document.getElementById('dropQty').value, 10) || 1,
-        unitPrice: parseFloat(document.getElementById('unitPrice').value) || 0,
-        subTotal: parseFloat(document.getElementById('subTotal').value) || 0,
-        statementNo: document.getElementById('statementNo').value.trim()
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      window.renderTable = function () {
+        const q = document.getElementById('searchInput').value.trim().toLowerCase();
+        const tbody = document.getElementById('tableBody');
+        tbody.innerHTML = '';
+        let totalTrucks = 0;
+        let totalSub = 0;
+        let rowNum = 0;
+
+        records.forEach(function (item, index) {
+          const hay = [item.docNo, item.plateNo, item.pickupLocation, item.dropoffLocation, item.statementNo, item.blankCol]
+            .join(' ')
+            .toLowerCase();
+          if (q && !hay.includes(q)) return;
+          rowNum++;
+
+          const trucks = parseInt(item.truckQty, 10) || 0;
+          const unitP = parseFloat(item.unitPrice) || 0;
+          const subP = parseFloat(item.subTotal) || 0;
+          totalTrucks += trucks;
+          totalSub += subP;
+
+          const tr = document.createElement('tr');
+          tr.innerHTML =
+            '<td class="text-center">' + rowNum + '</td>' +
+            '<td class="text-center">' + escapeHtml(formatDisplayDate(item.shipDate)) + '</td>' +
+            '<td class="text-center">' + escapeHtml(item.blankCol) + '</td>' +
+            '<td class="text-center">' + escapeHtml(item.docNo) + '</td>' +
+            '<td class="text-center">' + escapeHtml(item.plateNo) + '</td>' +
+            '<td class="text-center">' + escapeHtml(item.pickupLocation) + '</td>' +
+            '<td>' + escapeHtml(item.dropoffLocation) + '</td>' +
+            '<td class="text-center">' + trucks + '</td>' +
+            '<td class="text-center">' + escapeHtml(item.dropQty) + '</td>' +
+            '<td class="text-right">$ ' + unitP.toFixed(2) + '</td>' +
+            '<td class="text-right">$ ' + subP.toFixed(2) + '</td>' +
+            '<td class="text-center">' + escapeHtml(item.statementNo) + '</td>' +
+            '<td class="col-actions no-print text-center" style="white-space:nowrap;">' +
+              '<button type="button" class="btn-edit" onclick="editRecord(' + index + ')">កែ</button> ' +
+              '<button type="button" class="btn-danger" onclick="deleteRecord(' + index + ')">លុប</button>' +
+            '</td>';
+          tbody.appendChild(tr);
+        });
+
+        if (rowNum === 0) {
+          tbody.innerHTML = '<tr><td colspan="13" class="empty-state">មិនទាន់មានទិន្នន័យទេ។ សូមបញ្ចូលទិន្នន័យខាងលើ។</td></tr>';
+        }
+
+        document.getElementById('totalTrucks').textContent = totalTrucks;
+        document.getElementById('totalSub').textContent = '$ ' + totalSub.toFixed(2);
       };
 
-      const editIndex = parseInt(document.getElementById('editIndex').value, 10);
-      if (editIndex >= 0) {
-        records[editIndex] = entry;
-      } else {
-        records.push(entry);
-      }
-      saveStorage();
-      resetForm();
-      renderTable();
-    });
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const entry = {
+          shipDate: document.getElementById('shipDate').value,
+          blankCol: document.getElementById('blankCol').value.trim(),
+          docNo: document.getElementById('docNo').value.trim(),
+          plateNo: document.getElementById('plateNo').value.trim(),
+          pickupLocation: document.getElementById('pickupLocation').value.trim(),
+          dropoffLocation: document.getElementById('dropoffLocation').value,
+          truckQty: parseInt(document.getElementById('truckQty').value, 10) || 1,
+          dropQty: parseInt(document.getElementById('dropQty').value, 10) || 1,
+          unitPrice: parseFloat(document.getElementById('unitPrice').value) || 0,
+          subTotal: parseFloat(document.getElementById('subTotal').value) || 0,
+          statementNo: document.getElementById('statementNo').value.trim()
+        };
 
-    function editRecord(index) {
-      const item = records[index];
-      if (!item) return;
-
-      document.getElementById('editIndex').value = index;
-      document.getElementById('shipDate').value = item.shipDate;
-      document.getElementById('blankCol').value = item.blankCol || '';
-      document.getElementById('docNo').value = item.docNo;
-      document.getElementById('plateNo').value = item.plateNo;
-      document.getElementById('pickupLocation').value = item.pickupLocation;
-      document.getElementById('dropoffLocation').value = item.dropoffLocation;
-      document.getElementById('truckQty').value = item.truckQty;
-      document.getElementById('dropQty').value = item.dropQty;
-      document.getElementById('unitPrice').value = item.unitPrice;
-      document.getElementById('subTotal').value = item.subTotal;
-      document.getElementById('statementNo').value = item.statementNo;
-
-      document.getElementById('formTitle').textContent = 'កែប្រែទិន្នន័យ';
-      document.getElementById('submitBtn').textContent = '💾 ធ្វើបច្ចុប្បន្នភាព';
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function deleteRecord(index) {
-      if (confirm('តើអ្នកពិតជាចង់លុបជួរនេះមែនទេ?')) {
-        records.splice(index, 1);
+        const editIndex = parseInt(document.getElementById('editIndex').value, 10);
+        if (editIndex >= 0) {
+          records[editIndex] = entry;
+        } else {
+          records.push(entry);
+        }
         saveStorage();
-        renderTable();
+        window.resetForm();
+        window.renderTable();
+      });
+
+      window.editRecord = function (index) {
+        const item = records[index];
+        if (!item) return;
+        document.getElementById('editIndex').value = index;
+        document.getElementById('shipDate').value = item.shipDate;
+        document.getElementById('blankCol').value = item.blankCol || '';
+        document.getElementById('docNo').value = item.docNo;
+        document.getElementById('plateNo').value = item.plateNo;
+        document.getElementById('pickupLocation').value = item.pickupLocation;
+        document.getElementById('dropoffLocation').value = item.dropoffLocation;
+        document.getElementById('truckQty').value = item.truckQty;
+        document.getElementById('dropQty').value = item.dropQty;
+        document.getElementById('unitPrice').value = item.unitPrice;
+        document.getElementById('subTotal').value = item.subTotal;
+        document.getElementById('statementNo').value = item.statementNo;
+
+        document.getElementById('formTitle').textContent = 'កែប្រែទិន្នន័យ';
+        document.getElementById('submitBtn').textContent = '💾 ធ្វើបច្ចុប្បន្នភាព';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.deleteRecord = function (index) {
+        if (confirm('តើអ្នកពិតជាចង់លុបជួរនេះមែនទេ?')) {
+          records.splice(index, 1);
+          saveStorage();
+          window.renderTable();
+        }
+      };
+
+      window.clearAllData = function () {
+        if (records.length === 0) return;
+        if (confirm('តើអ្នកពិតជាចង់លុបទិន្នន័យទាំងអស់មែនទេ?')) {
+          records = [];
+          saveStorage();
+          window.renderTable();
+        }
+      };
+
+      window.resetForm = function () {
+        form.reset();
+        document.getElementById('editIndex').value = -1;
+        document.getElementById('pickupLocation').value = 'TPP';
+        shipDateInput.value = new Date().toISOString().split('T')[0];
+        document.getElementById('formTitle').textContent = 'បញ្ចូលទិន្នន័យថ្មី';
+        document.getElementById('submitBtn').textContent = '➕ រក្សាទុកទិន្នន័យ';
+      };
+
+      function updatePrintDate() {
+        const now = new Date();
+        document.getElementById('printDateText').textContent = 'កាលបរិច្ឆេទបោះពុម្ព: ' + now.toLocaleString('km-KH');
       }
-    }
 
-    function clearAllData() {
-      if (records.length === 0) return;
-      if (confirm('តើអ្នកពិតជាចង់លុបទិន្នន័យទាំងអស់មែនទេ?')) {
-        records = [];
-        saveStorage();
-        renderTable();
-      }
-    }
-
-    function resetForm() {
-      form.reset();
-      document.getElementById('editIndex').value = -1;
-      document.getElementById('pickupLocation').value = 'TPP';
-      shipDateInput.value = new Date().toISOString().split('T')[0];
-      document.getElementById('formTitle').textContent = 'បញ្ចូលទិន្នន័យថ្មី';
-      document.getElementById('submitBtn').textContent = '➕ រក្សាទុកទិន្នន័យ';
-    }
-
-    function updatePrintDate() {
-      const now = new Date();
-      document.getElementById('printDateText').textContent = 'កាលបរិច្ឆេទបោះពុម្ព: ' + now.toLocaleString('km-KH');
-    }
-
-    function printReport() {
-      updatePrintDate();
-      window.print();
-    }
-
-    function saveAsPDF() {
-      updatePrintDate();
-      const element = document.getElementById('printArea');
-      if (typeof html2pdf !== 'undefined') {
-        const actionCells = document.querySelectorAll('.col-actions');
-        const toolbar = document.querySelector('.toolbar');
-        const printHeader = document.querySelector('.print-header');
-
-        actionCells.forEach(el => el.style.display = 'none');
-        if (toolbar) toolbar.style.display = 'none';
-        if (printHeader) printHeader.style.display = 'block';
-
-        html2pdf()
-          .set({
-            margin: 8,
-            filename: 'shipping-report-' + new Date().toISOString().split('T')[0] + '.pdf',
-            image: { type: 'jpeg', quality: 0.98 },
-            html2canvas: { scale: 2, useCORS: true },
-            jsPDF: { unit: 'mm', format: 'a4', orientation: 'landscape' }
-          })
-          .from(element)
-          .save()
-          .finally(() => {
-            actionCells.forEach(el => el.style.display = '');
-            if (toolbar) toolbar.style.display = '';
-            if (printHeader) printHeader.style.display = '';
-          });
-      } else {
+      window.printReport = function () {
+        updatePrintDate();
         window.print();
-      }
-    }
+      };
 
-    renderTable();
+      window.saveAsPDF = function () {
+        updatePrintDate();
+        const element = document.getElementById('printArea');
+        if (typeof html2pdf !== 'undefined') {
+          const actionCells = document.querySelectorAll('.col-actions');
+          const toolbar = document.querySelector('.toolbar');
+          const printHeader = document.querySelector('.print-header');
+
+          actionCells.forEach(function (el) { el.style.display = 'none'; });
+          if (toolbar) toolbar.style.display = 'none';
+          if (printHeader) printHeader.style.display = 'block';
+
+          html2pdf()
+            .set({
+              margin: 8,
+              filename: 'shipping-report-' + new Date().toISOString().split('T')[0] + '.pdf',
+              image: { type: 'jpeg', quality: 0.98 },
+              html2canvas: { scale: 2, useCORS: true },
+              jsPDF: { unit: 'mm', format: 'a4', orientation: 'landscape' }
+            })
+            .from(element)
+            .save()
+            .finally(function () {
+              actionCells.forEach(function (el) { el.style.display = ''; });
+              if (toolbar) toolbar.style.display = '';
+              if (printHeader) printHeader.style.display = '';
+            });
+        } else {
+          window.print();
+        }
+      };
+
+      window.renderTable();
+    });
   </script>
 </body>
 </html>
