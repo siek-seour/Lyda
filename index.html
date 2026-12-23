@@ -6,7 +6,7 @@
   <title>ប្រព័ន្ធគ្រប់គ្រងទិន្នន័យដឹកជញ្ជូន</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Moul&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --primary: #1a56db;
@@ -40,8 +40,20 @@
       align-items: center;
       gap: 12px;
     }
-    header h1 { font-size: 1.4rem; color: var(--primary); }
+    header h1 {
+      font-family: 'Moul', 'Noto Sans Khmer', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: var(--primary);
+      line-height: 1.6;
+    }
     header p { font-size: 0.9rem; color: var(--muted); }
+    .header-date {
+      font-size: 0.92rem;
+      color: #111827;
+      font-weight: 600;
+      margin-top: 4px;
+    }
     .actions-top { display: flex; gap: 10px; flex-wrap: wrap; }
     button {
       font-family: inherit;
@@ -74,10 +86,13 @@
       margin-bottom: 20px;
     }
     .card h2 {
-      font-size: 1.15rem;
+      font-family: 'Moul', 'Noto Sans Khmer', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 400;
       margin-bottom: 14px;
       border-bottom: 1px solid #e5e7eb;
       padding-bottom: 8px;
+      line-height: 1.6;
     }
     .form-grid {
       display: grid;
@@ -132,6 +147,14 @@
       print-color-adjust: exact;
     }
     .print-header { display: none; text-align: center; margin-bottom: 14px; }
+    .print-header h2 {
+      font-family: 'Moul', 'Noto Sans Khmer', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 400;
+      margin-bottom: 6px;
+      border: none;
+      padding: 0;
+    }
     .empty-state { text-align: center; color: var(--muted); padding: 20px 10px; }
 
     @media print {
@@ -152,6 +175,7 @@
       <div>
         <h1>ប្រព័ន្ធបញ្ចូលទិន្នន័យដឹកជញ្ជូន</h1>
         <p>ទម្រង់តារាងស្តង់ដារតាមរូបភាពគំរូ និងមុខងាររក្សាទុក PDF</p>
+        <div class="header-date" id="headerDateText"></div>
       </div>
       <div class="actions-top">
         <button type="button" class="btn-success" onclick="saveAsPDF()">📄 រក្សាទុក PDF</button>
@@ -165,7 +189,7 @@
         <input type="hidden" id="editIndex" value="-1" />
         <div class="form-grid">
           <div class="form-group">
-            <label for="shipDate">ថ្ងៃ *</label>
+            <label for="shipDate">ថ្ងៃ ខែ ឆ្នាំ *</label>
             <input type="date" id="shipDate" required />
           </div>
           <div class="form-group">
@@ -567,6 +591,22 @@
       const unitPriceInput = document.getElementById('unitPrice');
       const subTotalInput = document.getElementById('subTotal');
 
+      const khmerMonths = [
+        'មករា', 'កុម្ភៈ', 'មីនា', 'មេសា', 'ឧសភា', 'មិថុនា',
+        'កក្កដា', 'សីហា', 'កញ្ញា', 'តុលា', 'វិច្ឆិកា', 'ធ្នូ'
+      ];
+
+      function getKhmerDateString(dateObj) {
+        const d = dateObj || new Date();
+        const day = d.getDate();
+        const month = khmerMonths[d.getMonth()];
+        const year = d.getFullYear();
+        return 'ថ្ងៃទី ' + day + ' ខែ ' + month + ' ឆ្នាំ ' + year;
+      }
+
+      // បង្ហាញកាលបរិច្ឆេទ ថ្ងៃ ខែ ឆ្នាំ នៅខាងលើទំព័រ
+      document.getElementById('headerDateText').textContent = 'កាលបរិច្ឆេទ៖ ' + getKhmerDateString(new Date());
+
       shipDateInput.value = new Date().toISOString().split('T')[0];
 
       unitPriceInput.addEventListener('input', function () {
@@ -579,7 +619,7 @@
         if (!isoDate) return '';
         const parts = isoDate.split('-');
         if (parts.length !== 3) return isoDate;
-        return parts[2] + '.' + parts[1] + '.' + parts[0];
+        return parts[2] + '-' + parts[1] + '-' + parts[0];
       }
 
       function saveStorage() {
@@ -723,8 +763,7 @@
       };
 
       function updatePrintDate() {
-        const now = new Date();
-        document.getElementById('printDateText').textContent = 'កាលបរិច្ឆេទបោះពុម្ព: ' + now.toLocaleString('km-KH');
+        document.getElementById('printDateText').textContent = 'កាលបរិច្ឆេទបោះពុម្ព៖ ' + getKhmerDateString(new Date());
       }
 
       window.printReport = function () {
